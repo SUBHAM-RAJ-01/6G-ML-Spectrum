@@ -1,0 +1,8 @@
+# Place your Kaggle RF signal dataset here
+# Recommended datasets:
+# - RadioML 2016.10a (RML2016.10a_dict.pkl)
+# - RadioML 2018.01a
+# - DeepSig RF datasets
+#
+# Download from: https://www.kaggle.com/datasets
+# Search for: "radio signal classification" or "RadioML"
